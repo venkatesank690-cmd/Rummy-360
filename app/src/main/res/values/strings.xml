@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">Rummy 249</string>
+    <string name="app_subtitle">13-Card • 6 Players • 249 Pool</string>
+    <string name="tab_lobby">Table</string>
+    <string name="tab_scoreboard">Pool 249</string>
+    <string name="tab_rules">Rules</string>
+
+    <string name="action_play_now">Deal Table</string>
+    <string name="action_resume_game">Resume Table</string>
+    <string name="action_new_match">New Match</string>
+    <string name="action_sort">Sort</string>
+    <string name="action_group">Group</string>
+    <string name="action_discard">Discard</string>
+    <string name="action_declare">Declare</string>
+    <string name="action_drop">Drop</string>
+    <string name="action_next_round">Deal Next Round</string>
+    <string name="action_move_left">Move Left</string>
+    <string name="action_move_right">Move Right</string>
+    <string name="action_ungroup">Clear Groups</string>
+    <string name="action_record_round">Record Round</string>
+    <string name="action_undo_round">Undo Last</string>
+    <string name="action_reset_pool">Reset Pool</string>
+    <string name="action_save_round">Save Round</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_play_again">New Championship</string>
+    <string name="action_scorekeeper">Scorekeeper</string>
+
+    <string name="cd_closed_deck">Closed draw deck</string>
+    <string name="cd_open_deck">Open discard pile</string>
+    <string name="cd_wild_joker">Wild cut joker card</string>
+    <string name="cd_finish_slot">Finish declaration slot</string>
+    <string name="cd_hero_banner">Luxury emerald rummy card table</string>
+    <string name="cd_trophy_banner">Championship golden trophy on felt table</string>
+    <string name="cd_back_to_lobby">Back to lobby</string>
+    <string name="cd_scoreboard_open">View Pool 249 scoreboard</string>
+    <string name="cd_rules_open">View Rummy 249 rules</string>
+    <string name="cd_settings_open">Table settings</string>
+
+    <string name="label_wild_joker">WILD</string>
+    <string name="label_open_pile">OPEN</string>
+    <string name="label_closed_pile">DECK</string>
+    <string name="label_finish_slot">SHOW</string>
+    <string name="label_eliminated">OUT</string>
+    <string name="label_dropped">DROP</string>
+    <string name="label_winner">WIN</string>
+    <string name="label_champion">CHAMPION</string>
+    <string name="label_pure">PURE</string>
+    <string name="label_impure">IMPURE</string>
+    <string name="label_set">SET</string>
+    <string name="label_invalid">DEAD</string>
+    <string name="label_your_turn">Your Turn — Draw a Card</string>
+    <string name="label_your_turn_discard">Select 1 Card to Discard or Declare</string>
+    <string name="label_pool_limit">249 Pts Limit</string>
+    <string name="label_safe_zone">Safe ≤ 249 pts • Out at 250+</string>
+    <string name="label_round_history">Round History</string>
+    <string name="label_no_rounds_yet">No completed rounds yet. Play a hand or tap Record Round to track a physical card table.</string>
+</resources>

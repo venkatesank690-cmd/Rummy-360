@@ -1,0 +1,6 @@
+{
+  "name": "Rummy 249",
+  "description": "Six-player 13-card Indian Pool Rummy with 249-point elimination rules, live emerald felt table, smart AI opponents, and pool scoreboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
